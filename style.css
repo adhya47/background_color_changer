@@ -1,0 +1,46 @@
+.body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  height: 300px;
+  width: 100%;
+  border: 2px solid black;
+  display: flex;
+  gap: 20px;
+  position: absolute;
+  justify-content: center;
+}
+
+.button {
+  position: relative;
+  top: 90px;
+  height: 50px;
+  width: 50px;
+  border: 2px solid black;
+}
+
+.pink {
+  background-color: pink;
+}
+
+.blue {
+  background-color: rgb(125, 125, 243);
+}
+
+.red {
+  background-color: rgb(244, 90, 90);
+}
+
+.orange {
+  background-color: rgb(247, 189, 82);
+}
+
+.green {
+  background-color: rgb(92, 235, 92);
+}
+
+.yellow {
+  background-color: rgb(234, 234, 78);
+}
